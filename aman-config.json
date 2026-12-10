@@ -1,29 +1,30 @@
 {
- "code": 319,
- "version": "4.218",
- "apk": "https://github.com/ahmed07077/aman-app/releases/download/index/aman-4.218.apk",
- "sha256": "4b46fb73cf3576e4af67b446c596455a15afa3cf9ee232c8ccddfe9d17fed3ba",
- "size": 20415572,
+ "code": 327,
+ "version": "4.226",
+ "apk": "https://github.com/ahmed07077/aman-app/releases/download/index/aman-4.226.apk",
+ "sha256": "5f3b5ad4da4fb6321f82f97cc31bad1be1bd41a8ce10ae7301ef3edf83a8858c",
+ "size": 20419668,
  "notes": [
-  "التحديث من جوه التطبيق بقى بينزّل الفرق بس — حوالي ١٫١ ميجا بدل ٢٠، طول ما النسخة اللي عندك هي اللي الباتش بيتبني منها.",
-  "ولو نسختك مش متطابقة، بينزّل الملف الكامل عادي — مفيش تركيب أعمى، والملف لازم يطابق البصمة قبل أي تسطيب."
+  "أول ما تفتح أمان بيفحص التحديث لوحده، ولو فيه نسخة أحدث بيقولك رقمها وحجم التنزيل قبل ما ينزّل أي حاجة.",
+  "التحديث من جوه التطبيق بينزّل الفرق بس — حوالي ٠٫٨ ميجا بدل ٢٠، طول ما النسخة اللي عندك هي اللي الباتش بيتبني منها.",
+  "لو نسختك مش متطابقة بينزّل الملف الكامل ويستنى موافقتك، والملف لازم يطابق البصمة قبل أي تسطيب."
  ],
  "patch": {
   "from": {
-   "code": 317,
-   "version": "4.216",
-   "sha256": "d43445b8d22441d84d053e6e30fd8c678af055aef00adc0450f1055fcd063932",
-   "size": 20407380
+   "code": 326,
+   "version": "4.225",
+   "sha256": "3bc6822d059f329d0fddc180d2728caf1250be653edda43a1dea945587bb800e",
+   "size": 20419668
   },
   "to": {
-   "code": 319,
-   "version": "4.218",
-   "sha256": "4b46fb73cf3576e4af67b446c596455a15afa3cf9ee232c8ccddfe9d17fed3ba",
-   "size": 20415572
+   "code": 327,
+   "version": "4.226",
+   "sha256": "5f3b5ad4da4fb6321f82f97cc31bad1be1bd41a8ce10ae7301ef3edf83a8858c",
+   "size": 20419668
   },
-  "file": "https://github.com/ahmed07077/aman-app/releases/download/index/aman-4.216-to-4.218.patch",
-  "sha256": "0e3c81b64550ca7e7272b316adbfa72ea98a645b36cabaa5116b64187cbedf48",
-  "size": 1125907,
+  "file": "https://github.com/ahmed07077/aman-app/releases/download/index/aman-4.225-to-4.226.patch",
+  "sha256": "6f740c93e3703b88b4d312c16b3b2fc338d387346b6fee3eb8b9d47545dd99cb",
+  "size": 810807,
   "method": "instinct-patch-1"
  }
 }
