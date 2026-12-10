@@ -1,12 +1,29 @@
 {
- "code": 317,
- "version": "4.216",
- "apk": "https://github.com/ahmed07077/aman-app/releases/download/index/aman-4.216.apk",
- "sha256": "d43445b8d22441d84d053e6e30fd8c678af055aef00adc0450f1055fcd063932",
- "size": 20407380,
+ "code": 319,
+ "version": "4.218",
+ "apk": "https://github.com/ahmed07077/aman-app/releases/download/index/aman-4.218.apk",
+ "sha256": "4b46fb73cf3576e4af67b446c596455a15afa3cf9ee232c8ccddfe9d17fed3ba",
+ "size": 20415572,
  "notes": [
-  "إصلاح: «حدّث من جوه التطبيق» كان بينزّل الملف سليم وبعدها التسطيب يرفضه برسالة إن الملف تالف — المشكلة اتصلّحت والتحديث بقى بيتسطّب من جوه التطبيق.",
-  "ولو أي خطوة فشلت، اختيار «هاتلي لينك أنزّل منه» لسه موجود وبيشتغل زي ما هو.",
-  "مفيش أي تغيير تاني في التطبيق."
- ]
+  "التحديث من جوه التطبيق بقى بينزّل الفرق بس — حوالي ١٫١ ميجا بدل ٢٠، طول ما النسخة اللي عندك هي اللي الباتش بيتبني منها.",
+  "ولو نسختك مش متطابقة، بينزّل الملف الكامل عادي — مفيش تركيب أعمى، والملف لازم يطابق البصمة قبل أي تسطيب."
+ ],
+ "patch": {
+  "from": {
+   "code": 317,
+   "version": "4.216",
+   "sha256": "d43445b8d22441d84d053e6e30fd8c678af055aef00adc0450f1055fcd063932",
+   "size": 20407380
+  },
+  "to": {
+   "code": 319,
+   "version": "4.218",
+   "sha256": "4b46fb73cf3576e4af67b446c596455a15afa3cf9ee232c8ccddfe9d17fed3ba",
+   "size": 20415572
+  },
+  "file": "https://github.com/ahmed07077/aman-app/releases/download/index/aman-4.216-to-4.218.patch",
+  "sha256": "0e3c81b64550ca7e7272b316adbfa72ea98a645b36cabaa5116b64187cbedf48",
+  "size": 1125907,
+  "method": "instinct-patch-1"
+ }
 }
