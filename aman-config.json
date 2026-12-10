@@ -1,51 +1,34 @@
 {
- "code": 331,
- "version": "4.230",
- "apk": "https://github.com/ahmed07077/aman-app/releases/download/index/aman-4.230.apk",
- "sha256": "55de2cf1cb5a9dc8f319e92d8bbab0306f5fc4b066b722ca37e8ce02aaa22bec",
- "size": 20427860,
+ "code": 332,
+ "version": "4.231",
+ "apk": "https://github.com/ahmed07077/aman-app/releases/download/index/aman-4.231.apk",
+ "sha256": "ac3b79329fd4b3afaba947500043afff1ed5ff39b71fe4483d01dfbe009fc188",
+ "size": 20431956,
  "notes": [
-  "شاشة التحديث بقت تعرض حجم التحميل الحقيقي: حجم الفرق لو فيه فرق بيبدأ من نسختك، وحجم الملف الكامل لو مفيش.",
-  "بقى فيه فروق تحديث من آخر أربع نسخ منشورة، والبرنامج بيختار اللي أساسه بصمة نسختك بالظبط.",
-  "لو الفرق مش مطابق لنسختك بالبايت، بيقولك صريح قبل ما يبدأ وينزّل الملف الكامل بدل ما يوعدك بحجم صغير."
+  "التنزيل بيكمّل من آخر بايت بدل ما يبدأ من الأول: لو التطبيق اتقفل أو الشبكة قطعت، اللي نزل محفوظ والتنزيل يكمّل من نفس المكان.",
+  "البرنامج بيحاول تاني لحد ٦٠ مرة طالما في بايتات جديدة بتوصل، ومهلة القراءة بقت ٤٥ ثانية بدل ٢٠.",
+  "الجزئي بقى بيفضل بعد قفل التطبيق: زمان كان بيتمسح أول فتحة، فأي قفل في نص التنزيل كان بيرجّعك للصفر.",
+  "في شاشة التشخيص سطر «حالة الفرق»: الفرق شغال ولا لأ، ومن أنهي نسخة، وحجمه."
  ],
  "patch": {
   "from": {
-   "code": 330,
-   "version": "4.229",
-   "sha256": "72ab29a82e915609ce419ad77d9f691733a0265ad0bc95ab7e2a7f42a34506eb",
-   "size": 20427860
-  },
-  "to": {
    "code": 331,
    "version": "4.230",
    "sha256": "55de2cf1cb5a9dc8f319e92d8bbab0306f5fc4b066b722ca37e8ce02aaa22bec",
    "size": 20427860
   },
-  "file": "https://github.com/ahmed07077/aman-app/releases/download/index/aman-4.229-to-4.230.patch",
-  "sha256": "db6e6e1d80765b36e4386cfc3d080bee3e5cbec79abbdaaa6d67ca11746b0f05",
-  "size": 1509083,
+  "to": {
+   "code": 332,
+   "version": "4.231",
+   "sha256": "ac3b79329fd4b3afaba947500043afff1ed5ff39b71fe4483d01dfbe009fc188",
+   "size": 20431956
+  },
+  "file": "https://github.com/ahmed07077/aman-app/releases/download/index/aman-4.230-to-4.231.patch",
+  "sha256": "2f2abff995c418f4bb8328af6a6e80c21bc25e985d5f002fcabf2fa4a2adec89",
+  "size": 1458344,
   "method": "instinct-patch-1"
  },
  "patches": [
-  {
-   "from": {
-    "code": 327,
-    "version": "4.226",
-    "sha256": "5f3b5ad4da4fb6321f82f97cc31bad1be1bd41a8ce10ae7301ef3edf83a8858c",
-    "size": 20419668
-   },
-   "to": {
-    "code": 331,
-    "version": "4.230",
-    "sha256": "55de2cf1cb5a9dc8f319e92d8bbab0306f5fc4b066b722ca37e8ce02aaa22bec",
-    "size": 20427860
-   },
-   "file": "https://github.com/ahmed07077/aman-app/releases/download/index/aman-4.226-to-4.230.patch",
-   "sha256": "59c7c74eb408ddc03f0ed0407f1b1dccbac282ecf47a8d5c8994ac1414d93270",
-   "size": 1898356,
-   "method": "instinct-patch-1"
-  },
   {
    "from": {
     "code": 328,
@@ -54,14 +37,14 @@
     "size": 20431956
    },
    "to": {
-    "code": 331,
-    "version": "4.230",
-    "sha256": "55de2cf1cb5a9dc8f319e92d8bbab0306f5fc4b066b722ca37e8ce02aaa22bec",
-    "size": 20427860
+    "code": 332,
+    "version": "4.231",
+    "sha256": "ac3b79329fd4b3afaba947500043afff1ed5ff39b71fe4483d01dfbe009fc188",
+    "size": 20431956
    },
-   "file": "https://github.com/ahmed07077/aman-app/releases/download/index/aman-4.227-to-4.230.patch",
-   "sha256": "b0d5a57083b2f44cdc633137146455717abc63a58364f23f4e394ddbbd713b13",
-   "size": 2128740,
+   "file": "https://github.com/ahmed07077/aman-app/releases/download/index/aman-4.227-to-4.231.patch",
+   "sha256": "b2739929970346cb65cd0d5be1f94c206ebe62cb7267bf898ec55373abac3192",
+   "size": 2133304,
    "method": "instinct-patch-1"
   },
   {
@@ -72,14 +55,14 @@
     "size": 20423764
    },
    "to": {
-    "code": 331,
-    "version": "4.230",
-    "sha256": "55de2cf1cb5a9dc8f319e92d8bbab0306f5fc4b066b722ca37e8ce02aaa22bec",
-    "size": 20427860
+    "code": 332,
+    "version": "4.231",
+    "sha256": "ac3b79329fd4b3afaba947500043afff1ed5ff39b71fe4483d01dfbe009fc188",
+    "size": 20431956
    },
-   "file": "https://github.com/ahmed07077/aman-app/releases/download/index/aman-4.228-to-4.230.patch",
-   "sha256": "00fab9141f59798e51e55df1e0ed2d5ea3a6d39be6cdbd458f439f32d82e13c0",
-   "size": 1516029,
+   "file": "https://github.com/ahmed07077/aman-app/releases/download/index/aman-4.228-to-4.231.patch",
+   "sha256": "9b38ddd5296f7125670b1747915c56e5d2e973986cf278a67dcc6a34a39f6126",
+   "size": 1523706,
    "method": "instinct-patch-1"
   },
   {
@@ -90,14 +73,32 @@
     "size": 20427860
    },
    "to": {
+    "code": 332,
+    "version": "4.231",
+    "sha256": "ac3b79329fd4b3afaba947500043afff1ed5ff39b71fe4483d01dfbe009fc188",
+    "size": 20431956
+   },
+   "file": "https://github.com/ahmed07077/aman-app/releases/download/index/aman-4.229-to-4.231.patch",
+   "sha256": "6895b50f83dd2d59f60792c2f848f989bfd223ba1afdd70049b9747deb83bc5a",
+   "size": 1519720,
+   "method": "instinct-patch-1"
+  },
+  {
+   "from": {
     "code": 331,
     "version": "4.230",
     "sha256": "55de2cf1cb5a9dc8f319e92d8bbab0306f5fc4b066b722ca37e8ce02aaa22bec",
     "size": 20427860
    },
-   "file": "https://github.com/ahmed07077/aman-app/releases/download/index/aman-4.229-to-4.230.patch",
-   "sha256": "db6e6e1d80765b36e4386cfc3d080bee3e5cbec79abbdaaa6d67ca11746b0f05",
-   "size": 1509083,
+   "to": {
+    "code": 332,
+    "version": "4.231",
+    "sha256": "ac3b79329fd4b3afaba947500043afff1ed5ff39b71fe4483d01dfbe009fc188",
+    "size": 20431956
+   },
+   "file": "https://github.com/ahmed07077/aman-app/releases/download/index/aman-4.230-to-4.231.patch",
+   "sha256": "2f2abff995c418f4bb8328af6a6e80c21bc25e985d5f002fcabf2fa4a2adec89",
+   "size": 1458344,
    "method": "instinct-patch-1"
   }
  ]
