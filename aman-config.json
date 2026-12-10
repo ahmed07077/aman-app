@@ -1,30 +1,30 @@
 {
- "code": 327,
- "version": "4.226",
- "apk": "https://github.com/ahmed07077/aman-app/releases/download/index/aman-4.226.apk",
- "sha256": "5f3b5ad4da4fb6321f82f97cc31bad1be1bd41a8ce10ae7301ef3edf83a8858c",
- "size": 20419668,
+ "code": 328,
+ "version": "4.227",
+ "apk": "https://github.com/ahmed07077/aman-app/releases/download/index/aman-4.227.apk",
+ "sha256": "d821d05f533127c8368c705b879ba2270007483ea42561b9bbb391736872568b",
+ "size": 20431956,
  "notes": [
-  "أول ما تفتح أمان بيفحص التحديث لوحده، ولو فيه نسخة أحدث بيقولك رقمها وحجم التنزيل قبل ما ينزّل أي حاجة.",
-  "التحديث من جوه التطبيق بينزّل الفرق بس — حوالي ٠٫٨ ميجا بدل ٢٠، طول ما النسخة اللي عندك هي اللي الباتش بيتبني منها.",
+  "إعدادين جداد في الإعدادات ‹ التحديث: «التحديث التلقائي» (مقفول من الأول) و«التنزيل على واي فاي بس» (مفعّل من الأول). الفحص بيفضل شغال كل ما تفتح البرنامج في الحالتين.",
+  "التحديث من جوه التطبيق بينزّل الفرق بس — حوالي ٢ ميجا بدل ٢٠، طول ما النسخة اللي عندك هي اللي الباتش بيتبني منها.",
   "لو نسختك مش متطابقة بينزّل الملف الكامل ويستنى موافقتك، والملف لازم يطابق البصمة قبل أي تسطيب."
  ],
  "patch": {
   "from": {
-   "code": 326,
-   "version": "4.225",
-   "sha256": "3bc6822d059f329d0fddc180d2728caf1250be653edda43a1dea945587bb800e",
-   "size": 20419668
-  },
-  "to": {
    "code": 327,
    "version": "4.226",
    "sha256": "5f3b5ad4da4fb6321f82f97cc31bad1be1bd41a8ce10ae7301ef3edf83a8858c",
    "size": 20419668
   },
-  "file": "https://github.com/ahmed07077/aman-app/releases/download/index/aman-4.225-to-4.226.patch",
-  "sha256": "6f740c93e3703b88b4d312c16b3b2fc338d387346b6fee3eb8b9d47545dd99cb",
-  "size": 810807,
+  "to": {
+   "code": 328,
+   "version": "4.227",
+   "sha256": "d821d05f533127c8368c705b879ba2270007483ea42561b9bbb391736872568b",
+   "size": 20431956
+  },
+  "file": "https://github.com/ahmed07077/aman-app/releases/download/index/aman-4.226-to-4.227.patch",
+  "sha256": "f9942cce52c9bf8afb90a5cb5345ab56eea8f5b1da27cfc9700f0c4d748650ca",
+  "size": 2128239,
   "method": "instinct-patch-1"
  }
 }
