@@ -1,82 +1,97 @@
 {
   "app": "aman",
   "repo": "ahmed07077/aman-app",
-  "code": 369,
-  "version": "4.268",
-  "apk": "https://github.com/ahmed07077/aman-app/releases/download/v4.268/aman-4.268.apk",
-  "sha256": "81dc6e6ea1294902ccbb9d9d63cd460899d8fc9c88c47013cf4c1a6c260c2e3f",
-  "md5": "2ae288c58192aa4cbc794e20c27d455d",
+  "code": 370,
+  "version": "4.269",
+  "apk": "https://github.com/ahmed07077/aman-app/releases/download/v4.269/aman-4.269.apk",
+  "sha256": "5050268a2b07da61fb0fcc93809ac0df0c60c6c4eb6567b1ffd0abfbb5613608",
+  "md5": "e9dc15529a3d4b2c89cdfb1ba6a919e4",
   "size": 21791898,
   "signing_cert_sha256": "certificate sha-256 digest: 0446fbc881623d7932771fdf0bed6574f6de6215b413925b94aa84719f05d71d",
   "prev": {
-    "version": "4.267",
-    "code": 368,
-    "sha256": "a2be569e77719df5c12e27a7c3f4bd1a1d245f62cac657619ed9593ac7f8c674"
+    "version": "4.268",
+    "code": 369,
+    "sha256": "81dc6e6ea1294902ccbb9d9d63cd460899d8fc9c88c47013cf4c1a6c260c2e3f"
   },
   "patches": [
     {
       "method": "instinct-patch-1",
-      "file": "https://github.com/ahmed07077/aman-app/releases/download/v4.268/aman-4.267-to-4.268.patch",
-      "sha256": "95eec4dc364f3ccdc90aee3babeaf71dae6df6b7f1f0c14a73268cc6a23803a3",
-      "size": 4014797,
-      "from": {
-        "version": "4.267",
-        "code": 368,
-        "sha256": "a2be569e77719df5c12e27a7c3f4bd1a1d245f62cac657619ed9593ac7f8c674"
-      },
-      "to": {
-        "code": 369,
-        "sha256": "81dc6e6ea1294902ccbb9d9d63cd460899d8fc9c88c47013cf4c1a6c260c2e3f"
-      }
-    },
-    {
-      "method": "instinct-patch-1",
-      "file": "https://github.com/ahmed07077/aman-app/releases/download/v4.268/aman-4.266-to-4.268.patch",
-      "sha256": "c99628e8655dfefc8884052b486478398860d43bd7881cd4ac42202aa8f282d8",
-      "size": 4031005,
-      "from": {
-        "version": "4.266",
-        "code": 367,
-        "sha256": "7fcbb11cfd5976e255990a537cf2b2a85c4309b7b960c7a03a21e87e4b326bf2"
-      },
-      "to": {
-        "code": 369,
-        "sha256": "81dc6e6ea1294902ccbb9d9d63cd460899d8fc9c88c47013cf4c1a6c260c2e3f"
-      }
-    },
-    {
-      "method": "instinct-patch-1",
-      "file": "https://github.com/ahmed07077/aman-app/releases/download/v4.268/aman-4.265-to-4.268.patch",
-      "sha256": "f05f74d4c641faa22c3f64386eb600ba3f7c9e4dccfd307a7b2268982cf1008c",
-      "size": 4060005,
-      "from": {
-        "version": "4.265",
-        "code": 366,
-        "sha256": "4bc301b5117dd32e8b7e26c410cc42ddf6255c63c9d760fda1177c6b3b467dc0"
-      },
-      "to": {
-        "code": 369,
-        "sha256": "81dc6e6ea1294902ccbb9d9d63cd460899d8fc9c88c47013cf4c1a6c260c2e3f"
-      }
-    },
-    {
-      "method": "instinct-patch-1",
-      "file": "https://github.com/ahmed07077/aman-app/releases/download/v4.268/aman-4.264-to-4.268.patch",
-      "sha256": "d66fcec06628f6d9bf7be1ad42993eee1e6bd1dfa93024028c3b3d6f690c1e24",
-      "size": 4582550,
+      "file": "https://github.com/ahmed07077/aman-app/releases/download/v4.269/aman-4.264-to-4.269.patch",
+      "sha256": "0ffcd569ff924196d0c5d6cfaa6e4aaa8bb0ca2beb3cfaddd16d1a973f5ac43d",
+      "size": 4828086,
       "from": {
         "version": "4.264",
         "code": 365,
         "sha256": "313f6a2d4b119fa2a37e9ad643345eba01e4dd870c7834f8198f691278e6b495"
       },
       "to": {
+        "code": 370,
+        "sha256": "5050268a2b07da61fb0fcc93809ac0df0c60c6c4eb6567b1ffd0abfbb5613608"
+      }
+    },
+    {
+      "method": "instinct-patch-1",
+      "file": "https://github.com/ahmed07077/aman-app/releases/download/v4.269/aman-4.268-to-4.269.patch",
+      "sha256": "d0e75ad1bfd13542476723b5f9947938f251528100243d0c163678fcdb768668",
+      "size": 1898713,
+      "from": {
+        "version": "4.268",
         "code": 369,
         "sha256": "81dc6e6ea1294902ccbb9d9d63cd460899d8fc9c88c47013cf4c1a6c260c2e3f"
+      },
+      "to": {
+        "code": 370,
+        "sha256": "5050268a2b07da61fb0fcc93809ac0df0c60c6c4eb6567b1ffd0abfbb5613608"
+      }
+    },
+    {
+      "method": "instinct-patch-1",
+      "file": "https://github.com/ahmed07077/aman-app/releases/download/v4.269/aman-4.267-to-4.269.patch",
+      "sha256": "e92265174ada010742690470c7ac6fa8405245488bce74936192cb7e5a688bd1",
+      "size": 4721889,
+      "from": {
+        "version": "4.267",
+        "code": 368,
+        "sha256": "a2be569e77719df5c12e27a7c3f4bd1a1d245f62cac657619ed9593ac7f8c674"
+      },
+      "to": {
+        "code": 370,
+        "sha256": "5050268a2b07da61fb0fcc93809ac0df0c60c6c4eb6567b1ffd0abfbb5613608"
+      }
+    },
+    {
+      "method": "instinct-patch-1",
+      "file": "https://github.com/ahmed07077/aman-app/releases/download/v4.269/aman-4.266-to-4.269.patch",
+      "sha256": "9e02a4ae56d4c342e64b0c5f83e97892a0abac2a312dc5c7052c20d1940b8185",
+      "size": 4720422,
+      "from": {
+        "version": "4.266",
+        "code": 367,
+        "sha256": "7fcbb11cfd5976e255990a537cf2b2a85c4309b7b960c7a03a21e87e4b326bf2"
+      },
+      "to": {
+        "code": 370,
+        "sha256": "5050268a2b07da61fb0fcc93809ac0df0c60c6c4eb6567b1ffd0abfbb5613608"
+      }
+    },
+    {
+      "method": "instinct-patch-1",
+      "file": "https://github.com/ahmed07077/aman-app/releases/download/v4.269/aman-4.265-to-4.269.patch",
+      "sha256": "2f3b16f54002821dccfff3617a9b3d30b49be3082f7d0476e943d46e1bb6f3e0",
+      "size": 4723842,
+      "from": {
+        "version": "4.265",
+        "code": 366,
+        "sha256": "4bc301b5117dd32e8b7e26c410cc42ddf6255c63c9d760fda1177c6b3b467dc0"
+      },
+      "to": {
+        "code": 370,
+        "sha256": "5050268a2b07da61fb0fcc93809ac0df0c60c6c4eb6567b1ffd0abfbb5613608"
       }
     }
   ],
   "notes": [
-    "أصوات الأذان رجعت زي ما كانت: العفاسي · محمد رفعت · ناصر القطامي · أذان الحرم المكي، ومعاهم «بدون صوت». اللي كان مختار صوت بيفضل عليه، واللي كان مقفول بيفضل مقفول.",
-    "الحسن الثاني والتسجيل الحر اتشالوا من القايمة."
+    "صوت الأذان بقى أعلى (+8dB) على مسار المنبه، من غير أي تغيير في التسجيلات نفسها.",
+    "كلمة «باقي» اتشالت من الشريط العائم: بقى «العصر ٣:٤٢» بدل «العصر باقي ٣:٤٢»."
   ]
 }
