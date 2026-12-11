@@ -9,26 +9,11 @@
  "size": 21795994,
  "signing_cert_sha256": "certificate sha-256 digest: 0446fbc881623d7932771fdf0bed6574f6de6215b413925b94aa84719f05d71d",
  "prev": {
-  "version": "4.270",
-  "code": 371,
-  "sha256": "d91d5c377488797c0e7e973927e22f433b814e6de334d5477ab657647eb3a045"
+  "version": "4.269",
+  "code": 370,
+  "sha256": "5050268a2b07da61fb0fcc93809ac0df0c60c6c4eb6567b1ffd0abfbb5613608"
  },
  "patches": [
-  {
-   "method": "instinct-patch-1",
-   "file": "https://github.com/ahmed07077/aman-app/releases/download/v4.271/aman-4.270-to-4.271.patch",
-   "sha256": "3b4793d1c8e2c4b0a8c167991917a00fc434f8312c81f1a091bb161411583b8d",
-   "size": 619654,
-   "from": {
-    "version": "4.270",
-    "code": 371,
-    "sha256": "d91d5c377488797c0e7e973927e22f433b814e6de334d5477ab657647eb3a045"
-   },
-   "to": {
-    "code": 372,
-    "sha256": "c8c8d30e4d2e6e07e87e64b14e08eb9f0342a3439eb992ea6191b1fafaa38c64"
-   }
-  },
   {
    "method": "instinct-patch-1",
    "file": "https://github.com/ahmed07077/aman-app/releases/download/v4.271/aman-4.269-to-4.271.patch",
