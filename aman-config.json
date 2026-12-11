@@ -1,97 +1,85 @@
 {
-  "app": "aman",
-  "repo": "ahmed07077/aman-app",
-  "code": 370,
-  "version": "4.269",
-  "apk": "https://github.com/ahmed07077/aman-app/releases/download/v4.269/aman-4.269.apk",
-  "sha256": "5050268a2b07da61fb0fcc93809ac0df0c60c6c4eb6567b1ffd0abfbb5613608",
-  "md5": "e9dc15529a3d4b2c89cdfb1ba6a919e4",
-  "size": 21791898,
-  "signing_cert_sha256": "certificate sha-256 digest: 0446fbc881623d7932771fdf0bed6574f6de6215b413925b94aa84719f05d71d",
-  "prev": {
+ "app": "aman",
+ "repo": "ahmed07077/aman-app",
+ "code": 372,
+ "version": "4.271",
+ "apk": "https://github.com/ahmed07077/aman-app/releases/download/v4.271/aman-4.271.apk",
+ "sha256": "c8c8d30e4d2e6e07e87e64b14e08eb9f0342a3439eb992ea6191b1fafaa38c64",
+ "md5": "3ca81f8e45a2ab4050d52c2ff7c85e27",
+ "size": 21795994,
+ "signing_cert_sha256": "certificate sha-256 digest: 0446fbc881623d7932771fdf0bed6574f6de6215b413925b94aa84719f05d71d",
+ "prev": {
+  "version": "4.270",
+  "code": 371,
+  "sha256": "d91d5c377488797c0e7e973927e22f433b814e6de334d5477ab657647eb3a045"
+ },
+ "patches": [
+  {
+   "method": "instinct-patch-1",
+   "file": "https://github.com/ahmed07077/aman-app/releases/download/v4.271/aman-4.270-to-4.271.patch",
+   "sha256": "3b4793d1c8e2c4b0a8c167991917a00fc434f8312c81f1a091bb161411583b8d",
+   "size": 619654,
+   "from": {
+    "version": "4.270",
+    "code": 371,
+    "sha256": "d91d5c377488797c0e7e973927e22f433b814e6de334d5477ab657647eb3a045"
+   },
+   "to": {
+    "code": 372,
+    "sha256": "c8c8d30e4d2e6e07e87e64b14e08eb9f0342a3439eb992ea6191b1fafaa38c64"
+   }
+  },
+  {
+   "method": "instinct-patch-1",
+   "file": "https://github.com/ahmed07077/aman-app/releases/download/v4.271/aman-4.269-to-4.271.patch",
+   "sha256": "4fc9be1e91b270564b4c9ce4ce9a955ca59fe457ef0a8cad4295a9365c1fdd9d",
+   "size": 1489773,
+   "from": {
+    "version": "4.269",
+    "code": 370,
+    "sha256": "5050268a2b07da61fb0fcc93809ac0df0c60c6c4eb6567b1ffd0abfbb5613608"
+   },
+   "to": {
+    "code": 372,
+    "sha256": "c8c8d30e4d2e6e07e87e64b14e08eb9f0342a3439eb992ea6191b1fafaa38c64"
+   }
+  },
+  {
+   "method": "instinct-patch-1",
+   "file": "https://github.com/ahmed07077/aman-app/releases/download/v4.271/aman-4.268-to-4.271.patch",
+   "sha256": "ba14a484793cc1f41cb35e97fad9958c86d385a89b5feca8a22dcc7e2187318c",
+   "size": 1913630,
+   "from": {
     "version": "4.268",
     "code": 369,
     "sha256": "81dc6e6ea1294902ccbb9d9d63cd460899d8fc9c88c47013cf4c1a6c260c2e3f"
+   },
+   "to": {
+    "code": 372,
+    "sha256": "c8c8d30e4d2e6e07e87e64b14e08eb9f0342a3439eb992ea6191b1fafaa38c64"
+   }
   },
-  "patches": [
-    {
-      "method": "instinct-patch-1",
-      "file": "https://github.com/ahmed07077/aman-app/releases/download/v4.269/aman-4.264-to-4.269.patch",
-      "sha256": "0ffcd569ff924196d0c5d6cfaa6e4aaa8bb0ca2beb3cfaddd16d1a973f5ac43d",
-      "size": 4828086,
-      "from": {
-        "version": "4.264",
-        "code": 365,
-        "sha256": "313f6a2d4b119fa2a37e9ad643345eba01e4dd870c7834f8198f691278e6b495"
-      },
-      "to": {
-        "code": 370,
-        "sha256": "5050268a2b07da61fb0fcc93809ac0df0c60c6c4eb6567b1ffd0abfbb5613608"
-      }
-    },
-    {
-      "method": "instinct-patch-1",
-      "file": "https://github.com/ahmed07077/aman-app/releases/download/v4.269/aman-4.268-to-4.269.patch",
-      "sha256": "d0e75ad1bfd13542476723b5f9947938f251528100243d0c163678fcdb768668",
-      "size": 1898713,
-      "from": {
-        "version": "4.268",
-        "code": 369,
-        "sha256": "81dc6e6ea1294902ccbb9d9d63cd460899d8fc9c88c47013cf4c1a6c260c2e3f"
-      },
-      "to": {
-        "code": 370,
-        "sha256": "5050268a2b07da61fb0fcc93809ac0df0c60c6c4eb6567b1ffd0abfbb5613608"
-      }
-    },
-    {
-      "method": "instinct-patch-1",
-      "file": "https://github.com/ahmed07077/aman-app/releases/download/v4.269/aman-4.267-to-4.269.patch",
-      "sha256": "e92265174ada010742690470c7ac6fa8405245488bce74936192cb7e5a688bd1",
-      "size": 4721889,
-      "from": {
-        "version": "4.267",
-        "code": 368,
-        "sha256": "a2be569e77719df5c12e27a7c3f4bd1a1d245f62cac657619ed9593ac7f8c674"
-      },
-      "to": {
-        "code": 370,
-        "sha256": "5050268a2b07da61fb0fcc93809ac0df0c60c6c4eb6567b1ffd0abfbb5613608"
-      }
-    },
-    {
-      "method": "instinct-patch-1",
-      "file": "https://github.com/ahmed07077/aman-app/releases/download/v4.269/aman-4.266-to-4.269.patch",
-      "sha256": "9e02a4ae56d4c342e64b0c5f83e97892a0abac2a312dc5c7052c20d1940b8185",
-      "size": 4720422,
-      "from": {
-        "version": "4.266",
-        "code": 367,
-        "sha256": "7fcbb11cfd5976e255990a537cf2b2a85c4309b7b960c7a03a21e87e4b326bf2"
-      },
-      "to": {
-        "code": 370,
-        "sha256": "5050268a2b07da61fb0fcc93809ac0df0c60c6c4eb6567b1ffd0abfbb5613608"
-      }
-    },
-    {
-      "method": "instinct-patch-1",
-      "file": "https://github.com/ahmed07077/aman-app/releases/download/v4.269/aman-4.265-to-4.269.patch",
-      "sha256": "2f3b16f54002821dccfff3617a9b3d30b49be3082f7d0476e943d46e1bb6f3e0",
-      "size": 4723842,
-      "from": {
-        "version": "4.265",
-        "code": 366,
-        "sha256": "4bc301b5117dd32e8b7e26c410cc42ddf6255c63c9d760fda1177c6b3b467dc0"
-      },
-      "to": {
-        "code": 370,
-        "sha256": "5050268a2b07da61fb0fcc93809ac0df0c60c6c4eb6567b1ffd0abfbb5613608"
-      }
-    }
-  ],
-  "notes": [
-    "صوت الأذان بقى أعلى (+8dB) على مسار المنبه، من غير أي تغيير في التسجيلات نفسها.",
-    "كلمة «باقي» اتشالت من الشريط العائم: بقى «العصر ٣:٤٢» بدل «العصر باقي ٣:٤٢»."
-  ]
+  {
+   "method": "instinct-patch-1",
+   "file": "https://github.com/ahmed07077/aman-app/releases/download/v4.271/aman-4.267-to-4.271.patch",
+   "sha256": "5cfa33e7c25efd91e64c94aaa823b89a0502d2a352c0939e6ea4e5938103512b",
+   "size": 4723420,
+   "from": {
+    "version": "4.267",
+    "code": 368,
+    "sha256": "a2be569e77719df5c12e27a7c3f4bd1a1d245f62cac657619ed9593ac7f8c674"
+   },
+   "to": {
+    "code": 372,
+    "sha256": "c8c8d30e4d2e6e07e87e64b14e08eb9f0342a3439eb992ea6191b1fafaa38c64"
+   }
+  }
+ ],
+ "notes": [
+  "الأيقونات اتظبطت: ١٧ أيقونة كانت أشكال بدائية بقت ليها رسمة واضحة (التقويم الهجري، ركن الأطفال، متابعة الصلوات، السنن الرواتب، أسماء الله، المكتبة الإسلامية، ورد القرآن، كمّل القراءة، إحصائياتي...).",
+  "كل الأيقونات بقت بنفس الحجم وفي نفس المربع البصري، ومراكزها متوسّطة.",
+  "تبويب «تعلّم» كان من غير أيقونة خالص — بقى ليه قبعة تخرج، وتبويب «أدوات» بقى شبكة ٢×٢ بدل التلت نقط.",
+  "بلاطة «متابعة الصلوات» بقت بأيقونتها هي بدل أيقونة «إحصائياتي».",
+  "في الستايل الحديث بلاطات الرئيسية كانت بتطلع أيقونة ساعة لكل قسم تقريبًا — بقت بأيقوناتها الصح، والبلاطة اللامعة زي ما هي."
+ ]
 }
