@@ -1,70 +1,49 @@
 {
  "app": "aman",
  "repo": "ahmed07077/aman-app",
- "code": 372,
- "version": "4.271",
- "apk": "https://github.com/ahmed07077/aman-app/releases/download/v4.271/aman-4.271.apk",
- "sha256": "28351a1725fa36850bb565c48ca9d58cb282c1fc40cdf73348cd76a7903aa1c9",
- "md5": "609941f80ae9176c5cf1c323b5454e69",
+ "code": 374,
+ "version": "4.273",
+ "apk": "https://github.com/ahmed07077/aman-app/releases/download/v4.273/aman-4.273.apk",
+ "sha256": "5f201c785bd4c7cd99ecaa1f0516e0db9e56aaf8239079d65445e66d4b1bf551",
+ "md5": "50e83cf0c15827dda903bec46c0b707b",
  "size": 21795994,
  "signing_cert_sha256": "certificate sha-256 digest: 0446fbc881623d7932771fdf0bed6574f6de6215b413925b94aa84719f05d71d",
  "prev": {
-  "version": "4.269",
-  "code": 370,
-  "sha256": "5050268a2b07da61fb0fcc93809ac0df0c60c6c4eb6567b1ffd0abfbb5613608"
+  "version": "4.271",
+  "code": 372,
+  "sha256": "28351a1725fa36850bb565c48ca9d58cb282c1fc40cdf73348cd76a7903aa1c9"
  },
  "patches": [
   {
    "method": "instinct-patch-1",
-   "file": "https://github.com/ahmed07077/aman-app/releases/download/v4.271/aman-4.269-to-4.271.patch",
-   "sha256": "ecb08bf1e513292886e34f36bf188a112963feb47e7d6dd3c87ceb2b8d788414",
-   "size": 1489932,
+   "file": "https://github.com/ahmed07077/aman-app/releases/download/v4.273/aman-4.269-to-4.273.patch",
+   "sha256": "712ca1843e09f8dd8908e9709f3b04fee7b5a13fb3c4f1bf5206076abfe9859a",
+   "size": 1492301,
    "from": {
     "version": "4.269",
     "code": 370,
     "sha256": "5050268a2b07da61fb0fcc93809ac0df0c60c6c4eb6567b1ffd0abfbb5613608"
    },
    "to": {
-    "code": 372,
-    "sha256": "28351a1725fa36850bb565c48ca9d58cb282c1fc40cdf73348cd76a7903aa1c9"
+    "code": 374,
+    "sha256": "5f201c785bd4c7cd99ecaa1f0516e0db9e56aaf8239079d65445e66d4b1bf551"
    }
   },
   {
    "method": "instinct-patch-1",
-   "file": "https://github.com/ahmed07077/aman-app/releases/download/v4.271/aman-4.268-to-4.271.patch",
-   "sha256": "e99153ad865965f18369e01a034dea6f5624f21bcf1d206bec2957d30990fad8",
-   "size": 1913675,
+   "file": "https://github.com/ahmed07077/aman-app/releases/download/v4.273/aman-4.271-to-4.273.patch",
+   "sha256": "4ea7d45206bb1453a5e4d98a6f250f2b423670c2e338793d397f86a0768810aa",
+   "size": 1159411,
    "from": {
-    "version": "4.268",
-    "code": 369,
-    "sha256": "81dc6e6ea1294902ccbb9d9d63cd460899d8fc9c88c47013cf4c1a6c260c2e3f"
-   },
-   "to": {
+    "version": "4.271",
     "code": 372,
     "sha256": "28351a1725fa36850bb565c48ca9d58cb282c1fc40cdf73348cd76a7903aa1c9"
-   }
-  },
-  {
-   "method": "instinct-patch-1",
-   "file": "https://github.com/ahmed07077/aman-app/releases/download/v4.271/aman-4.267-to-4.271.patch",
-   "sha256": "2783cbb31eb7f96c3d8834bb8815eade90561c4f950c4ee91279436bc161f4ab",
-   "size": 4723441,
-   "from": {
-    "version": "4.267",
-    "code": 368,
-    "sha256": "a2be569e77719df5c12e27a7c3f4bd1a1d245f62cac657619ed9593ac7f8c674"
    },
    "to": {
-    "code": 372,
-    "sha256": "28351a1725fa36850bb565c48ca9d58cb282c1fc40cdf73348cd76a7903aa1c9"
+    "code": 374,
+    "sha256": "5f201c785bd4c7cd99ecaa1f0516e0db9e56aaf8239079d65445e66d4b1bf551"
    }
   }
  ],
- "notes": [
-  "أيقونات الأقسام اتظبطت: ١٧ أيقونة كانت أشكال بدائية بقت ليها رسمة واضحة (التقويم الهجري، ركن الأطفال، متابعة الصلوات، السنن الرواتب، أسماء الله، المكتبة الإسلامية، ورد القرآن، كمّل القراءة، إحصائياتي...).",
-  "أيقونات الأقسام والبلاطات بقت بنفس الحجم وفي نفس المربع البصري، ومراكزها متوسّطة.",
-  "تبويب «تعلّم» كان من غير أيقونة خالص — بقى ليه قبعة تخرج، وتبويب «أدوات» بقى شبكة ٢×٢ بدل التلت نقط.",
-  "بلاطة «متابعة الصلوات» بقت بأيقونتها هي بدل أيقونة «إحصائياتي».",
-  "في الستايل الحديث بلاطات الرئيسية كانت بتطلع أيقونة ساعة لكل قسم تقريبًا — بقت بأيقوناتها الصح، والبلاطة اللامعة زي ما هي."
- ]
+ "notes": []
 }
