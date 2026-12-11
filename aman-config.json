@@ -1,100 +1,37 @@
 {
-  "app": "aman",
-  "repo": "ahmed07077/aman-app",
-  "code": 365,
-  "version": "4.264",
-  "apk": "https://github.com/ahmed07077/aman-app/releases/download/v4.264/aman-4.264.apk",
-  "sha256": "313f6a2d4b119fa2a37e9ad643345eba01e4dd870c7834f8198f691278e6b495",
-  "md5": "b3783aeb88a7e3b4b2024483363b201b",
-  "size": 20452436,
-  "signing_cert_sha256": "certificate sha-256 digest: 0446fbc881623d7932771fdf0bed6574f6de6215b413925b94aa84719f05d71d",
-  "prev": {
-    "version": "4.263",
-    "code": 364,
-    "sha256": "fc7a2015d60f4408639f8b954f52981aff7cdc5b1a2951ce32f2488d5e7dac11"
-  },
-  "patches": [
-    {
-      "method": "instinct-patch-1",
-      "file": "https://github.com/ahmed07077/aman-app/releases/download/v4.264/aman-4.231-to-4.264.patch",
-      "sha256": "79c910a09481e319954111cfd03b1f568aa474778dfa0d9bc0375954fb838c47",
-      "size": 2136262,
-      "from": {
-        "version": "4.231",
-        "code": 332,
-        "sha256": "ac3b79329fd4b3afaba947500043afff1ed5ff39b71fe4483d01dfbe009fc188"
-      },
-      "to": {
-        "code": 365,
-        "sha256": "313f6a2d4b119fa2a37e9ad643345eba01e4dd870c7834f8198f691278e6b495"
-      }
-    },
-    {
-      "method": "instinct-patch-1",
-      "file": "https://github.com/ahmed07077/aman-app/releases/download/v4.264/aman-4.263-to-4.264.patch",
-      "sha256": "e53c9576ba7e35b6c606343d2721da6a91c9cd8b2a22ca8fb6f17ca0dd9022ad",
-      "size": 1421203,
-      "from": {
-        "version": "4.263",
-        "code": 364,
-        "sha256": "fc7a2015d60f4408639f8b954f52981aff7cdc5b1a2951ce32f2488d5e7dac11"
-      },
-      "to": {
-        "code": 365,
-        "sha256": "313f6a2d4b119fa2a37e9ad643345eba01e4dd870c7834f8198f691278e6b495"
-      }
-    },
-    {
-      "method": "instinct-patch-1",
-      "file": "https://github.com/ahmed07077/aman-app/releases/download/v4.264/aman-4.262-to-4.264.patch",
-      "sha256": "78066979becec5eba3ad211b5ef782b8d16bb5a9d88373a60ddcfd65a9b7c5fb",
-      "size": 1421484,
-      "from": {
-        "version": "4.262",
-        "code": 363,
-        "sha256": "01933f18c15c52a8a12527525834d95a41325e59ae8a288440200f33a3b06fd6"
-      },
-      "to": {
-        "code": 365,
-        "sha256": "313f6a2d4b119fa2a37e9ad643345eba01e4dd870c7834f8198f691278e6b495"
-      }
-    },
-    {
-      "method": "instinct-patch-1",
-      "file": "https://github.com/ahmed07077/aman-app/releases/download/v4.264/aman-4.261-to-4.264.patch",
-      "sha256": "be71d86c6ad3784fa09669f52c0f03e47b1e5713d96247abb88ca0f95cd508dd",
-      "size": 1423883,
-      "from": {
-        "version": "4.261",
-        "code": 362,
-        "sha256": "b73d3ba791ba97b0f5d41236dee3e6ddce5d87cd70cec904d44eb8988f2e68f3"
-      },
-      "to": {
-        "code": 365,
-        "sha256": "313f6a2d4b119fa2a37e9ad643345eba01e4dd870c7834f8198f691278e6b495"
-      }
-    },
-    {
-      "method": "instinct-patch-1",
-      "file": "https://github.com/ahmed07077/aman-app/releases/download/v4.264/aman-4.260-to-4.264.patch",
-      "sha256": "6c3ec7a188fe748312239cbaf757aeffc1da23bd2717ad403b10806dc7903b05",
-      "size": 1536429,
-      "from": {
-        "version": "4.260",
-        "code": 361,
-        "sha256": "45c9d05a26c4c932f3a2b6e9e864aa6d061d2a0dbe32488c4b4a2db39024b111"
-      },
-      "to": {
-        "code": 365,
-        "sha256": "313f6a2d4b119fa2a37e9ad643345eba01e4dd870c7834f8198f691278e6b495"
-      }
-    }
-  ],
-  "notes": [
-    "كل مدينة برّه مصر بقت بتتحسب بطريقة بلدها: مكة والمدينة أم القرى، ودبي والكويت والدوحة والمنامة ومسقط وعمّان وإسطنبول كل واحدة بزواياها.",
-    "العشاء في مكة كان بدري ١٣ دقيقة (١٨:٥٧ بدل ١٩:١٠) — اتصلح.",
-    "مواقيت مصر ما اتغيّرتش: نفس الأرقام بالحرف في ٢٧ محافظة و١٢٢١١ مكان.",
-    "أرقام شاشة الحقوق بقت بالعدّ من البيانات: ١٣٢ دعاءً · ١٣٧ بابًا · ٣٦٠ ذكرًا · ٢٥ نبيًّا، منهم ٢٣ بنسخة مبسطة.",
-    "المدن برّه مصر بقت في البحث، وكل واحدة بتوقيت بلدها."
-  ]
+ "app": "aman",
+ "repo": "ahmed07077/aman-app",
+ "code": 367,
+ "version": "4.266",
+ "apk": "https://github.com/ahmed07077/aman-app/releases/download/v4.266/aman-4.266.apk",
+ "sha256": "7fcbb11cfd5976e255990a537cf2b2a85c4309b7b960c7a03a21e87e4b326bf2",
+ "md5": "d0c6031499cc5730f67875723524bd98",
+ "size": 20452436,
+ "signing_cert_sha256": "certificate sha-256 digest: 0446fbc881623d7932771fdf0bed6574f6de6215b413925b94aa84719f05d71d",
+ "prev": {
+  "version": "4.265",
+  "code": 366,
+  "sha256": "4bc301b5117dd32e8b7e26c410cc42ddf6255c63c9d760fda1177c6b3b467dc0"
+ },
+ "patches": [
+  {
+   "method": "instinct-patch-1",
+   "file": "https://github.com/ahmed07077/aman-app/releases/download/v4.266/aman-4.264-to-4.266.patch",
+   "sha256": "95524d51f77de4cd26427eeba332c74652da6c61b8920fc02e4b812d267b394c",
+   "size": 1770427,
+   "from": {
+    "version": "4.264",
+    "code": 365,
+    "sha256": "313f6a2d4b119fa2a37e9ad643345eba01e4dd870c7834f8198f691278e6b495"
+   },
+   "to": {
+    "code": 367,
+    "sha256": "7fcbb11cfd5976e255990a537cf2b2a85c4309b7b960c7a03a21e87e4b326bf2"
+   }
+  }
+ ],
+ "notes": [
+  "الشريط العائم بمواقيت الصلاة رجع مكانه، والعدّاد اللي فيه الثواني باين تاني.",
+  "مقاسات الخطوط والمسافات في كل الشاشات رجعت زي ما كانت بالحرف: العناوين والأوصاف والبار السفلي وكارت الأذان."
+ ]
 }
