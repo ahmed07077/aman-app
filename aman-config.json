@@ -1,37 +1,81 @@
 {
- "app": "aman",
- "repo": "ahmed07077/aman-app",
- "code": 367,
- "version": "4.266",
- "apk": "https://github.com/ahmed07077/aman-app/releases/download/v4.266/aman-4.266.apk",
- "sha256": "7fcbb11cfd5976e255990a537cf2b2a85c4309b7b960c7a03a21e87e4b326bf2",
- "md5": "d0c6031499cc5730f67875723524bd98",
- "size": 20452436,
- "signing_cert_sha256": "certificate sha-256 digest: 0446fbc881623d7932771fdf0bed6574f6de6215b413925b94aa84719f05d71d",
- "prev": {
-  "version": "4.265",
-  "code": 366,
-  "sha256": "4bc301b5117dd32e8b7e26c410cc42ddf6255c63c9d760fda1177c6b3b467dc0"
- },
- "patches": [
-  {
-   "method": "instinct-patch-1",
-   "file": "https://github.com/ahmed07077/aman-app/releases/download/v4.266/aman-4.264-to-4.266.patch",
-   "sha256": "95524d51f77de4cd26427eeba332c74652da6c61b8920fc02e4b812d267b394c",
-   "size": 1770427,
-   "from": {
-    "version": "4.264",
-    "code": 365,
-    "sha256": "313f6a2d4b119fa2a37e9ad643345eba01e4dd870c7834f8198f691278e6b495"
-   },
-   "to": {
+  "app": "aman",
+  "repo": "ahmed07077/aman-app",
+  "code": 368,
+  "version": "4.267",
+  "apk": "https://github.com/ahmed07077/aman-app/releases/download/v4.267/aman-4.267.apk",
+  "sha256": "a2be569e77719df5c12e27a7c3f4bd1a1d245f62cac657619ed9593ac7f8c674",
+  "md5": "ff0b347e8471c3e349f57196c040f9fe",
+  "size": 20452436,
+  "signing_cert_sha256": "certificate sha-256 digest: 0446fbc881623d7932771fdf0bed6574f6de6215b413925b94aa84719f05d71d",
+  "prev": {
+    "version": "4.266",
     "code": 367,
     "sha256": "7fcbb11cfd5976e255990a537cf2b2a85c4309b7b960c7a03a21e87e4b326bf2"
-   }
-  }
- ],
- "notes": [
-  "الشريط العائم بمواقيت الصلاة رجع مكانه، والعدّاد اللي فيه الثواني باين تاني.",
-  "مقاسات الخطوط والمسافات في كل الشاشات رجعت زي ما كانت بالحرف: العناوين والأوصاف والبار السفلي وكارت الأذان."
- ]
+  },
+  "patches": [
+    {
+      "method": "instinct-patch-1",
+      "file": "https://github.com/ahmed07077/aman-app/releases/download/v4.267/aman-4.266-to-4.267.patch",
+      "sha256": "fd18d5ce006adb84ec8648ef13efa39e77dd53e7068467926f3b62d5868c4ca5",
+      "size": 641804,
+      "from": {
+        "version": "4.266",
+        "code": 367,
+        "sha256": "7fcbb11cfd5976e255990a537cf2b2a85c4309b7b960c7a03a21e87e4b326bf2"
+      },
+      "to": {
+        "code": 368,
+        "sha256": "a2be569e77719df5c12e27a7c3f4bd1a1d245f62cac657619ed9593ac7f8c674"
+      }
+    },
+    {
+      "method": "instinct-patch-1",
+      "file": "https://github.com/ahmed07077/aman-app/releases/download/v4.267/aman-4.265-to-4.267.patch",
+      "sha256": "56b2c97366d9c4e2847567f2182a287ab355c390783cea2b76a043782154e01a",
+      "size": 677988,
+      "from": {
+        "version": "4.265",
+        "code": 366,
+        "sha256": "4bc301b5117dd32e8b7e26c410cc42ddf6255c63c9d760fda1177c6b3b467dc0"
+      },
+      "to": {
+        "code": 368,
+        "sha256": "a2be569e77719df5c12e27a7c3f4bd1a1d245f62cac657619ed9593ac7f8c674"
+      }
+    },
+    {
+      "method": "instinct-patch-1",
+      "file": "https://github.com/ahmed07077/aman-app/releases/download/v4.267/aman-4.264-to-4.267.patch",
+      "sha256": "ca5a6dcb44f496b9c6bb278a80fd2efe9f8466423a86e4e5705e90e9741039db",
+      "size": 1773100,
+      "from": {
+        "version": "4.264",
+        "code": 365,
+        "sha256": "313f6a2d4b119fa2a37e9ad643345eba01e4dd870c7834f8198f691278e6b495"
+      },
+      "to": {
+        "code": 368,
+        "sha256": "a2be569e77719df5c12e27a7c3f4bd1a1d245f62cac657619ed9593ac7f8c674"
+      }
+    },
+    {
+      "method": "instinct-patch-1",
+      "file": "https://github.com/ahmed07077/aman-app/releases/download/v4.267/aman-4.263-to-4.267.patch",
+      "sha256": "e15b94649361d64960af29767a916d767708cc40a8cb512924cfb03a6320fcf3",
+      "size": 1794015,
+      "from": {
+        "version": "4.263",
+        "code": 364,
+        "sha256": "fc7a2015d60f4408639f8b954f52981aff7cdc5b1a2951ce32f2488d5e7dac11"
+      },
+      "to": {
+        "code": 368,
+        "sha256": "a2be569e77719df5c12e27a7c3f4bd1a1d245f62cac657619ed9593ac7f8c674"
+      }
+    }
+  ],
+  "notes": [
+    "ظل الكروت رجع زي ما كان: كارت الأذان طالع من الصفحة تاني، وكل الكروت في التطبيق. مفيش أي تغيير تاني في الشكل."
+  ]
 }
