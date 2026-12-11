@@ -16,6 +16,21 @@
   "patches": [
     {
       "method": "instinct-patch-1",
+      "file": "https://github.com/ahmed07077/aman-app/releases/download/v4.264/aman-4.231-to-4.264.patch",
+      "sha256": "79c910a09481e319954111cfd03b1f568aa474778dfa0d9bc0375954fb838c47",
+      "size": 2136262,
+      "from": {
+        "version": "4.231",
+        "code": 332,
+        "sha256": "ac3b79329fd4b3afaba947500043afff1ed5ff39b71fe4483d01dfbe009fc188"
+      },
+      "to": {
+        "code": 365,
+        "sha256": "313f6a2d4b119fa2a37e9ad643345eba01e4dd870c7834f8198f691278e6b495"
+      }
+    },
+    {
+      "method": "instinct-patch-1",
       "file": "https://github.com/ahmed07077/aman-app/releases/download/v4.264/aman-4.263-to-4.264.patch",
       "sha256": "e53c9576ba7e35b6c606343d2721da6a91c9cd8b2a22ca8fb6f17ca0dd9022ad",
       "size": 1421203,
