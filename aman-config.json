@@ -1,130 +1,37 @@
 {
  "app": "aman",
  "repo": "ahmed07077/aman-app",
- "code": 389,
- "version": "4.288",
- "apk": "https://github.com/ahmed07077/aman-app/releases/download/v4.288/aman-4.288.apk",
- "sha256": "77f2c6308ba7047c59afa463915c56a4f35fd96246b9b5a3199ecdda6b81e832",
- "md5": "7e6d3ee5cf076f3228bc01b8876e8064",
+ "code": 391,
+ "version": "4.290",
+ "apk": "https://github.com/ahmed07077/aman-app/releases/download/v4.290/aman-4.290.apk",
+ "sha256": "464ffc9db8e95aaa12318b5fbedab6b2b1ce83af550ddacc7dc3d47431f2f2cd",
+ "md5": "95d80711cf81a79fff996c9d9d0d2f53",
  "size": 21800315,
  "signing_cert_sha256": "certificate sha-256 digest: 0446fbc881623d7932771fdf0bed6574f6de6215b413925b94aa84719f05d71d",
  "prev": {
-  "version": "4.287",
-  "code": 388,
-  "sha256": "416d36cf1d9d82fd50adb1529b7531fc42f48ae88eff2714daaabde8a44dccde"
+  "version": "4.288",
+  "code": 389,
+  "sha256": "77f2c6308ba7047c59afa463915c56a4f35fd96246b9b5a3199ecdda6b81e832"
  },
  "patches": [
   {
    "method": "instinct-patch-1",
-   "file": "https://github.com/ahmed07077/aman-app/releases/download/v4.288/aman-4.287-to-4.288.patch",
-   "sha256": "80d26c08b5139d1a6c0d9a7996268f3b57f512c05f135e2d6faa9475547e6a2a",
-   "size": 1018210,
+   "file": "https://github.com/ahmed07077/aman-app/releases/download/v4.290/aman-4.288-to-4.290.patch",
+   "sha256": "127e0d650b68671cc0ffb84fea2717248ff78d49c795a5c1b7c4a3b22ea6c68d",
+   "size": 1417607,
    "from": {
-    "version": "4.287",
-    "code": 388,
-    "sha256": "416d36cf1d9d82fd50adb1529b7531fc42f48ae88eff2714daaabde8a44dccde"
-   },
-   "to": {
+    "version": "4.288",
     "code": 389,
     "sha256": "77f2c6308ba7047c59afa463915c56a4f35fd96246b9b5a3199ecdda6b81e832"
-   }
-  },
-  {
-   "method": "instinct-patch-1",
-   "file": "https://github.com/ahmed07077/aman-app/releases/download/v4.288/aman-4.286-to-4.288.patch",
-   "sha256": "94b978cd8dc47fafc0ec74de760c2c3b4978bc3bde1dbc0f3c1a8549041947c1",
-   "size": 1845037,
-   "from": {
-    "version": "4.286",
-    "code": 387,
-    "sha256": "b375520a5c5e0c4de3a0cd27421c326563fb9839c5598ce50a130b40f41b2bd9"
    },
    "to": {
-    "code": 389,
-    "sha256": "77f2c6308ba7047c59afa463915c56a4f35fd96246b9b5a3199ecdda6b81e832"
-   }
-  },
-  {
-   "method": "instinct-patch-1",
-   "file": "https://github.com/ahmed07077/aman-app/releases/download/v4.288/aman-4.285-to-4.288.patch",
-   "sha256": "eb3eb133e0e097c7663d1462066e397f86412b90afefe487aec007d4a4a4bf40",
-   "size": 1927156,
-   "from": {
-    "version": "4.285",
-    "code": 386,
-    "sha256": "343f857c872e5441b0575dffb40f50f2c7108f509c634e5fd381b316da0e5531"
-   },
-   "to": {
-    "code": 389,
-    "sha256": "77f2c6308ba7047c59afa463915c56a4f35fd96246b9b5a3199ecdda6b81e832"
-   }
-  },
-  {
-   "method": "instinct-patch-1",
-   "file": "https://github.com/ahmed07077/aman-app/releases/download/v4.288/aman-4.284-to-4.288.patch",
-   "sha256": "5794211fd5c67a399d81e9f0acba0bc4a91cbcff2e2b1e4d2b8ee9381ba9adb7",
-   "size": 1927227,
-   "from": {
-    "version": "4.284",
-    "code": 385,
-    "sha256": "c07d793753f50d47fa34940dee7589162e5f0b6ea58ec355133862aa3c3faec8"
-   },
-   "to": {
-    "code": 389,
-    "sha256": "77f2c6308ba7047c59afa463915c56a4f35fd96246b9b5a3199ecdda6b81e832"
-   }
-  },
-  {
-   "method": "instinct-patch-1",
-   "file": "https://github.com/ahmed07077/aman-app/releases/download/v4.288/aman-4.283-to-4.288.patch",
-   "sha256": "71acebeee19f2f4d29a2564641347f8eacf80e7bc6f05d532bcbc224f5e6ec25",
-   "size": 1938071,
-   "from": {
-    "version": "4.283",
-    "code": 384,
-    "sha256": "4ed2a1634812170a33ac3256406456a203d8280718688420256ba5996418cd04"
-   },
-   "to": {
-    "code": 389,
-    "sha256": "77f2c6308ba7047c59afa463915c56a4f35fd96246b9b5a3199ecdda6b81e832"
-   }
-  },
-  {
-   "method": "instinct-patch-1",
-   "file": "https://github.com/ahmed07077/aman-app/releases/download/v4.288/aman-4.282-to-4.288.patch",
-   "sha256": "8e35b709fe2ce17e2b07c6b61d5a9ec6608d3d58ae95881047c98d723b0cb02d",
-   "size": 1937711,
-   "from": {
-    "version": "4.282",
-    "code": 383,
-    "sha256": "74893490b572e6cb81559ca53b4e807a97a834fe91498c37c9f3bba0dcfbafbe"
-   },
-   "to": {
-    "code": 389,
-    "sha256": "77f2c6308ba7047c59afa463915c56a4f35fd96246b9b5a3199ecdda6b81e832"
-   }
-  },
-  {
-   "method": "instinct-patch-1",
-   "file": "https://github.com/ahmed07077/aman-app/releases/download/v4.288/aman-4.273-to-4.288.patch",
-   "sha256": "96637d8587e606275eaf4e346c58e2245c299a7465c4f0cb2bd2a9400563a0c0",
-   "size": 1988850,
-   "from": {
-    "version": "4.273",
-    "code": 374,
-    "sha256": "5f201c785bd4c7cd99ecaa1f0516e0db9e56aaf8239079d65445e66d4b1bf551"
-   },
-   "to": {
-    "code": 389,
-    "sha256": "77f2c6308ba7047c59afa463915c56a4f35fd96246b9b5a3199ecdda6b81e832"
+    "code": 391,
+    "sha256": "464ffc9db8e95aaa12318b5fbedab6b2b1ce83af550ddacc7dc3d47431f2f2cd"
    }
   }
  ],
  "notes": [
-  "شريط المواقيت جوه إشعار أمان على شاشة القفل بقى بيتبع نمط التطبيق في اللون والشفافية.",
-  "تغيير نمط التطبيق أو لون الإشعار بقى بيتطبّق فورًا على الإشعار الدائم وعلى الشريط، من غير ما تقفل التطبيق.",
-  "الثواني في الإشعار الدائم موجودة وبتعدّ، وساعة القفل والتاريخ وكارت الإشعار في مكانهم.",
-  "صفوف الإعدادات بقت بتتداس من أي مكان فيها — قبل كده كان لازم تدوس على «مفعّل/مقفول» بالظبط.",
-  "حساب المواقيت مابقاش بيتكرر كل ثانية في الشريط — مرة في اليوم."
+  "إشعار الأذان بقى يتحدّث في حدود ثانية بعد أي تغيير في الإعدادات — قبل كده كان بياخد ١٧ ثانية.",
+  "أيقونة القمر في الوضع الليلي بقت باينة — قبل كده كانت مش بتتشاف خالص على الكارت الغامق."
  ]
 }
