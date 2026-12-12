@@ -9,9 +9,9 @@
  "size": 21800315,
  "signing_cert_sha256": "certificate sha-256 digest: 0446fbc881623d7932771fdf0bed6574f6de6215b413925b94aa84719f05d71d",
  "prev": {
-  "version": "4.288",
-  "code": 389,
-  "sha256": "77f2c6308ba7047c59afa463915c56a4f35fd96246b9b5a3199ecdda6b81e832"
+  "version": "4.289",
+  "code": 390,
+  "sha256": "1b21e457df081392b3c5e85f0991f07ca0c8931a257ef8e73b7ddc55d0ac0b43"
  },
  "patches": [
   {
@@ -28,10 +28,103 @@
     "code": 391,
     "sha256": "464ffc9db8e95aaa12318b5fbedab6b2b1ce83af550ddacc7dc3d47431f2f2cd"
    }
+  },
+  {
+   "method": "instinct-patch-1",
+   "file": "https://github.com/ahmed07077/aman-app/releases/download/v4.290/aman-4.287-to-4.290.patch",
+   "sha256": "8ce5913f54b54b48664b5707e51c82c330931694bd183dcccb176e20e95b7e32",
+   "size": 1492250,
+   "from": {
+    "version": "4.287",
+    "code": 388,
+    "sha256": "416d36cf1d9d82fd50adb1529b7531fc42f48ae88eff2714daaabde8a44dccde"
+   },
+   "to": {
+    "code": 391,
+    "sha256": "464ffc9db8e95aaa12318b5fbedab6b2b1ce83af550ddacc7dc3d47431f2f2cd"
+   }
+  },
+  {
+   "method": "instinct-patch-1",
+   "file": "https://github.com/ahmed07077/aman-app/releases/download/v4.290/aman-4.286-to-4.290.patch",
+   "sha256": "b684bea7a365cff9963d23d1b9ff1699442f835230e3e46556e2911b633023ec",
+   "size": 1849036,
+   "from": {
+    "version": "4.286",
+    "code": 387,
+    "sha256": "b375520a5c5e0c4de3a0cd27421c326563fb9839c5598ce50a130b40f41b2bd9"
+   },
+   "to": {
+    "code": 391,
+    "sha256": "464ffc9db8e95aaa12318b5fbedab6b2b1ce83af550ddacc7dc3d47431f2f2cd"
+   }
+  },
+  {
+   "method": "instinct-patch-1",
+   "file": "https://github.com/ahmed07077/aman-app/releases/download/v4.290/aman-4.285-to-4.290.patch",
+   "sha256": "d29157515020030f98e5136cf46d2c75afadf2439f656cc32b742b6c9bf2a02f",
+   "size": 1931960,
+   "from": {
+    "version": "4.285",
+    "code": 386,
+    "sha256": "343f857c872e5441b0575dffb40f50f2c7108f509c634e5fd381b316da0e5531"
+   },
+   "to": {
+    "code": 391,
+    "sha256": "464ffc9db8e95aaa12318b5fbedab6b2b1ce83af550ddacc7dc3d47431f2f2cd"
+   }
+  },
+  {
+   "method": "instinct-patch-1",
+   "file": "https://github.com/ahmed07077/aman-app/releases/download/v4.290/aman-4.284-to-4.290.patch",
+   "sha256": "58a4aa9df9ea896fbc5f33fefff1a9129b3384fd4b63846382cf2e08e2d3d735",
+   "size": 1932145,
+   "from": {
+    "version": "4.284",
+    "code": 385,
+    "sha256": "c07d793753f50d47fa34940dee7589162e5f0b6ea58ec355133862aa3c3faec8"
+   },
+   "to": {
+    "code": 391,
+    "sha256": "464ffc9db8e95aaa12318b5fbedab6b2b1ce83af550ddacc7dc3d47431f2f2cd"
+   }
+  },
+  {
+   "method": "instinct-patch-1",
+   "file": "https://github.com/ahmed07077/aman-app/releases/download/v4.290/aman-4.283-to-4.290.patch",
+   "sha256": "8f58678a0c6cba1987de4093d682d657f675016561c93d9eb66a9fe3919f9ec7",
+   "size": 1939781,
+   "from": {
+    "version": "4.283",
+    "code": 384,
+    "sha256": "4ed2a1634812170a33ac3256406456a203d8280718688420256ba5996418cd04"
+   },
+   "to": {
+    "code": 391,
+    "sha256": "464ffc9db8e95aaa12318b5fbedab6b2b1ce83af550ddacc7dc3d47431f2f2cd"
+   }
+  },
+  {
+   "method": "instinct-patch-1",
+   "file": "https://github.com/ahmed07077/aman-app/releases/download/v4.290/aman-4.282-to-4.290.patch",
+   "sha256": "b44430398784c9fe39cc316bcd11174b758b9a25c621fe2c4df8e04149326caf",
+   "size": 1939636,
+   "from": {
+    "version": "4.282",
+    "code": 383,
+    "sha256": "74893490b572e6cb81559ca53b4e807a97a834fe91498c37c9f3bba0dcfbafbe"
+   },
+   "to": {
+    "code": 391,
+    "sha256": "464ffc9db8e95aaa12318b5fbedab6b2b1ce83af550ddacc7dc3d47431f2f2cd"
+   }
   }
  ],
  "notes": [
-  "إشعار الأذان بقى يتحدّث في حدود ثانية بعد أي تغيير في الإعدادات — قبل كده كان بياخد ١٧ ثانية.",
-  "أيقونة القمر في الوضع الليلي بقت باينة — قبل كده كانت مش بتتشاف خالص على الكارت الغامق."
+  "أيقونة القمر جوه إشعار أمان بقت بلون بيبان على الكارت الغامق في الوضع الليلي: التباين طلع من ١٫٠١ (كانت بتختفي في الكارت) لـ ١٧٫١٦، وفي كارت النهار ١٧٫٠٤.",
+  "نص وأزرار كارت الإشعار بقوا بيتظبطوا على لون الكارت نفسه: لون التطبيق على الكارت الليلي كان تباينه ٢٫٧٤ وبقى أبيض (١٧٫١٦)، وعلى كارت النهار ٦٫٢٥.",
+  "أيقونة شريط الحالة بقت بلون ثابت رمادي (#767676) بدل ما كانت بتاخد لون الكارت — تباين ٤٫٥٤ على أبيض و٤٫٦٢ على أسود.",
+  "تغيير نمط التطبيق أو ليل/نهار أو شفافية الشريط بقى يظهر في الإشعار الدائم في نفس اللحظة، مش بعد دقيقة.",
+  "الثواني في الإشعار الدائم موجودة وبتعدّ ومربوطة بوقت الصلاة، وصفوف الإعدادات بتتداس من أي مكان فيها، وساعة القفل والتاريخ وكارت الإشعار فضلوا في مكانهم."
  ]
 }
